@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- HEADER WITH BACKGROUND VIDEO -->
+    <header id="head">
+        <video autoplay muted loop id="video-background">
+        <source src="background/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+    <div class="header-content">
+        <h1 id="name">Jesish Raj Bista</h1>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About</h2>
+    <p>
+        Hi, I’m Jesish Raj Bista. I’m an aspiring programmer with a strong interest in Python, 
+        NumPy, and web development. I enjoy building practical projects that help me understand 
+        concepts deeply. I’m continuously exploring new technologies, improving my problem-solving 
+        skills, and strengthening my programming foundation.
+    </p>
+</section>
+
+<!-- PROJECT SECTION -->
+<section id="projects">
+    <h2>My Project</h2>
+    <div id ="image">
+        <div class ="project-item">
+            <img src="image/img.png" alt="My Project Image">
+            <p class ="project-info">This is my desktop wallpaper.</p>
+        </div>
+
+        <div class ="project-item">
+            <img src="image/img.png" alt="My Project Image">
+            <p class = "project-info">This is my desktop wallpaper.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT FOOTER -->
+<footer id="contact">
+    <section>
+        <h2>Contact Me</h2>
+
+        <form id = "ContactForm">
+            <label for="name-input">Name: </label>
+            <input id="name-input" type="text" placeholder="Enter your name"><br>
+          
+            <label for="email-input">Email: </label>
+            <input id="email-input" type="email" placeholder="Enter your Email"><br>
+
+
+            <label for="message-input">Message: </label>
+            <textarea id="message-input" placeholder="Write the message" rows="4"></textarea><br>
+
+            <button type="submit">Send Message</button>
+            <p id="display"></p>
+        </form>
+
+        <p>Copyright &copy; 2025 Jesish Raj Bista</p>
+    </section>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

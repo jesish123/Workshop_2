@@ -1,0 +1,248 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Arial, Helvetica, sans-serif; 
+}
+
+/* BODY */
+body { 
+    background: #f5f5f5; 
+    color: #222; 
+    line-height: 1.6; 
+}
+
+/* HEADER WITH BACKGROUND VIDEO */ 
+#head { 
+    position: relative; 
+    width: 100%; 
+    height: 350px; 
+    overflow: hidden; 
+    color: black; 
+}
+
+/* VIDEO settings */ 
+#video-background { 
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transform: translate(-50%, -50%); 
+    z-index: -1; 
+    filter: brightness(100%); 
+}
+
+/* HEADER CONTENT */ 
+.header-content { 
+    position: relative; 
+    z-index: 10; 
+    height: 100%; 
+    padding: 30px 60px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    flex-wrap: wrap;
+}
+
+/* NAME */ 
+#name { 
+    font-size: 36px; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+
+/* HAMBURGER ICON */
+.hamburger {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+
+/* NAVBAR (FLEXBOX MOBILE-FIRST) */
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-links {
+    list-style: none;
+    display: none; /* hidden on mobile by default */
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 1rem;
+}
+
+.nav-links.open {
+    display: flex; /* show when JS adds '.open' */
+}
+
+.nav-links li { 
+    list-style: none; 
+}
+
+.nav-links a { 
+    color: whitesmoke; 
+    text-decoration: none; 
+    font-size: 20px; 
+    transition: .3s ease; 
+}
+
+.nav-links a:hover { 
+    color: #00aaff;
+}
+
+/* NAV LINKS DESKTOP */
+@media (min-width: 900px) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .nav-links {
+        display: flex !important;
+        flex-direction: row;
+        gap: 20px;
+        width: auto;
+    }
+    .hamburger {
+        display: none;
+    }
+}
+
+/* Show hamburger on mobile */
+@media (max-width: 900px) {
+    .hamburger {
+        display: block;
+        margin-top: 10px;
+    }
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+}
+
+/* SECTIONS */ 
+section { 
+    padding: 40px 60px; 
+    background: white;
+    margin: 20px auto; 
+    width: 85%; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); 
+} 
+
+section h2 { 
+    margin-bottom: 15px; 
+    font-size: 26px; 
+}
+
+/* PROJECTS GRID SECTION */
+#projects-grid,
+#image { 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.project-card,
+.project-item {
+    background: #2c2c2c;
+    color: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* PROJECT IMAGE RESPONSIVE */
+.project-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-item .project-info {
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Optional: single column on very small screens */
+@media (max-width: 600px) {
+    #projects-grid,
+    #image {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+        gap: 1rem;
+    }
+}
+
+/* FOOTER */ 
+footer { 
+    background: #222; 
+    color: white; 
+    padding: 40px 60px; 
+    margin-top: 20px; 
+    text-align: center; 
+} 
+
+footer section { 
+    background: none; 
+    box-shadow: none; 
+    width: 100%; 
+    padding: 0; 
+} 
+
+footer label { 
+    font-size: 16px; 
+    display: block; 
+    text-align: left; 
+    width: 40%; 
+    margin: 0 auto 5px; 
+} 
+
+footer input, footer textarea { 
+    width: 40%; 
+    padding: 10px; 
+    margin: 0 auto 20px; 
+    border: none; 
+    border-radius: 5px; 
+    display: block; 
+} 
+
+footer button { 
+    padding: 10px 20px; 
+    background: #00aaff; 
+    border: none; 
+    border-radius: 5px; 
+    font-size: 16px; 
+    color: white; 
+    cursor: pointer; 
+    transition: 0.3s; 
+} 
+
+footer button:hover { 
+    background: #0088cc; 
+} 
+
+footer p #display{ 
+    color: white; 
+    text-align: center; 
+} 
+
+footer p { 
+    margin-top: 25px; 
+    color: white; 
+}
